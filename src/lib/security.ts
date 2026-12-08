@@ -26,7 +26,7 @@ export function isSafeProviderImage(value: string | null | undefined): boolean {
   if (!value) return false;
   try {
     const url = new URL(value);
-    return url.protocol === "https:" && !url.username && !url.password && !url.port && ["images.credly.com", "cdn.credly.com", "leetcode.com", "assets.leetcode.com"].includes(url.hostname.toLowerCase());
+    return url.protocol === "https:" && !url.username && !url.password && !url.port && ["images.credly.com", "cdn.credly.com", "leetcode.com", "assets.leetcode.com", "github.githubassets.com"].includes(url.hostname.toLowerCase());
   } catch { return false; }
 }
 export function normaliseCredentialUrl(value: string | null | undefined): string | null {

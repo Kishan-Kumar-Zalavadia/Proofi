@@ -63,7 +63,7 @@ The application uses a small, understandable architecture: Next.js provides the 
 
 - **Credly:** Looks up publicly available badges and lets the owner select records to import.
 - **LeetCode:** Reads the public badge list exposed by LeetCode's public GraphQL endpoint.
-- **GitHub:** GitHub does not provide a stable public badge collection through the supported API. Proofi Hub explains this and supports manual entry instead of scraping profile pages or inventing imports.
+- **GitHub:** Reads achievements displayed on a public GitHub profile. GitHub does not expose achievements through its official API, so this best-effort import reads the public profile page and may need updates if GitHub changes its page markup.
 
 Provider availability and public endpoints can change. Imports are best-effort, require the user to review and select records, and never request a provider password.
 
