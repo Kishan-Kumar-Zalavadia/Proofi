@@ -63,7 +63,7 @@ export function SearchablePicker({
         <span className={value ? "picker-value" : "picker-placeholder"}>{value && <i className="identity-dot" style={{ backgroundColor: identityColor(value) }}/ >}{value || placeholder}</span><ChevronDown size={16}/>
       </button>
       {open && <div className="picker-popover">
-        <label className="picker-search"><Search size={15}/><input autoFocus value={search} onChange={(event) => setSearch(event.target.value)} placeholder={`Search ${label.toLowerCase()}…`}/></label>
+        <label className="picker-search"><Search size={15}/><input autoFocus onKeyDown={(event) => { if (event.key === "Enter") event.preventDefault(); }} value={search} onChange={(event) => setSearch(event.target.value)} placeholder={`Search ${label.toLowerCase()}…`}/></label>
         <div className="picker-options" role="listbox" aria-label={label}>
           {filtered.length === 0 && <p className="picker-no-results">No matching {label.toLowerCase()}.</p>}
           {filtered.map((option) => <div className="picker-option" key={`${option.kind}-${option.id || option.name}`}>
@@ -72,7 +72,7 @@ export function SearchablePicker({
           </div>)}
         </div>
         {search.trim() && !exact && <button type="button" className="picker-create-match" disabled={saving} onClick={() => create(search)}><Plus size={15}/>{saving ? "Adding…" : `Create “${search.trim()}”`}</button>}
-        {creating ? <form className="picker-create-form" onSubmit={(event) => { event.preventDefault(); void create(newName); }}><input autoFocus maxLength={80} value={newName} onChange={(event) => setNewName(event.target.value)} placeholder={`New ${label.toLowerCase()}`}/><button type="submit" disabled={!newName.trim() || saving}>{saving ? "Saving…" : "Add"}</button><button type="button" onClick={() => { setCreating(false); setNewName(""); }}>Cancel</button></form> : <div className="picker-footer"><button type="button" onClick={() => { setCreating(true); setNewName(search); }}><Plus size={14}/>Create custom {label.toLowerCase()}</button>{canRestoreDefaults && <button type="button" onClick={onRestoreDefaults}>Restore defaults</button>}</div>}
+        {creating ? <div className="picker-create-form"><input type="text" autoFocus maxLength={80} value={newName} onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); void create(newName); } }} onChange={(event) => setNewName(event.target.value)} placeholder={`New ${label.toLowerCase()}`}/><button type="button" disabled={!newName.trim() || saving} onClick={() => void create(newName)}>{saving ? "Saving…" : "Add"}</button><button type="button" onClick={() => { setCreating(false); setNewName(""); }}>Cancel</button></div> : <div className="picker-footer"><button type="button" onClick={() => { setCreating(true); setNewName(search); }}><Plus size={14}/>Create custom {label.toLowerCase()}</button>{canRestoreDefaults && <button type="button" onClick={onRestoreDefaults}>Restore defaults</button>}</div>}
       </div>}
     </div>
   </div>;

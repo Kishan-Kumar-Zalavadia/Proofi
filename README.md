@@ -31,7 +31,6 @@ It is a **credential collection and profile builder**, not a credential issuer. 
 - **Choose what is shared:** Set visibility for each credential and preview the public profile. Public pages show only credentials marked public.
 - **Make the profile personal:** Add a profile photo, headline, bio, and memorable profile URL; choose the public page's light or dark appearance.
 - **Keep lists useful:** Start with popular issuers and domains, then add custom options when a credential needs something more specific.
-- **Get optional local AI help:** Use Ollama running on your own computer to suggest credential details or draft a description. Review suggestions before saving; manual entry always works.
 
 ### A useful first-run walkthrough
 
@@ -43,10 +42,10 @@ It is a **credential collection and profile builder**, not a credential issuer. 
 
 ## How it works
 
-The application uses a small, understandable architecture: Next.js provides the product experience and server routes; Supabase provides identity, database, and file storage; optional AI requests go from the browser to the user's local Ollama service.
+The application uses a small, understandable architecture: Next.js provides the product experience and server routes, while Supabase provides identity, database, and file storage.
 
 <p align="center">
-  <img src="docs/images/architecture.svg" alt="Proofi Hub application architecture showing Next.js, Supabase, public profile views, and optional local Ollama" width="100%" />
+  <img src="docs/images/architecture.svg" alt="Proofi Hub application architecture showing Next.js, Supabase, and public profile views" width="100%" />
 </p>
 
 ### Stack
@@ -59,7 +58,6 @@ The application uses a small, understandable architecture: Next.js provides the 
 | Access control | Postgres Row Level Security | Owner-scoped dashboard access and public-only credential views |
 | Files | Supabase Storage | Private certificate and badge uploads, plus profile photos |
 | UI | CSS and Lucide icons | Responsive dashboard, dialogs, credential galleries, and public portfolio |
-| Optional AI | Ollama | Local credential suggestions and description drafts; no hosted model fallback |
 
 ### Provider support
 
@@ -78,8 +76,6 @@ Privacy is part of the product model, not a profile-level afterthought.
 - Public profile views expose profile presentation fields and credentials marked public; private credentials are excluded from those views.
 - Storage buckets are private. Storage policies allow owners to manage their files and allow public access only to assets attached to public credentials or a public profile photo.
 - The browser uses the Supabase publishable/anon key with RLS. **A service-role key is not required and must never be placed in browser code.**
-- Optional AI requests go directly from the browser to Ollama on loopback. Proofi Hub does not proxy them to a cloud model. Keep Ollama bound to loopback and allow only the app origins you need.
-- AI suggestions are not silently accepted; review them against the source before saving.
 
 **Verification boundary:** Proofi Hub organizes and presents evidence supplied by the owner or found on a public provider profile. A credential marked public is not independently verified by Proofi Hub or by the credential issuer. Use the source URL or credential ID where available to check it with the issuer.
 
@@ -91,7 +87,6 @@ Privacy is part of the product model, not a profile-level afterthought.
 - npm
 - A Supabase project for authentication and persistence
 - Google OAuth credentials only if you want Google sign-in
-- Ollama only if you want local AI assistance
 
 ### 1. Install the app
 
@@ -115,10 +110,6 @@ cp .env.example .env.local
 NEXT_PUBLIC_SUPABASE_URL=https://<project-ref>.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=<publishable-or-legacy-anon-key>
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
-
-# Optional: only needed for local AI assistance
-NEXT_PUBLIC_OLLAMA_BASE_URL=http://127.0.0.1:11434
-NEXT_PUBLIC_OLLAMA_MODEL=qwen3.5:4b
 ```
 
 The Supabase URL and publishable/anon key are used in the browser and are protected by RLS. Never use a service-role key here. Do not commit `.env.local` or OAuth secrets.
@@ -142,17 +133,6 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
-
-### Optional: enable local AI
-
-Install Ollama on the same computer as the browser, pull a model supported by your machine, and keep the service bound to loopback. The current suggested model is `qwen3.5:4b`:
-
-```bash
-ollama pull qwen3.5:4b
-ollama list
-```
-
-If the browser blocks a request from the app origin, configure Ollama with only the exact trusted local/deployed origins. Do not use a wildcard origin or expose port `11434` to the public internet. Browser local-network and CORS restrictions can limit AI access from a deployed site; credential entry and import do not depend on Ollama.
 
 ## Project map
 
@@ -189,6 +169,10 @@ npm run build     # Production build
 5. Point out that RLS, public views, and storage policies enforce the same visibility choices at the data layer.
 
 This walkthrough demonstrates the core product loop: **collect → organize → choose → share**.
+
+## Future scope
+
+- **Optional AI-assisted credential entry:** Explore privacy-first assistance that can extract credential details from an uploaded image or PDF and draft a concise description. Keep all suggestions optional, clearly marked as unverified, and subject to owner review before saving. Evaluate on-device processing first, with transparent data handling if hosted inference is ever considered.
 
 ## Documentation
 

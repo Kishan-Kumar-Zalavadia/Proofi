@@ -1,11 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, Award, FileText, Link2, LockKeyhole, Sparkles, Upload } from "lucide-react";
+import { ArrowRight, Award, FileText, Link2, LockKeyhole, Upload } from "lucide-react";
 
 const features = [
   [Award, "One home for every credential", "Bring certificates and digital badges together in a collection that feels like yours."],
   [Link2, "A link worth sharing", "Give recruiters and collaborators one clean place to explore your learning journey."],
   [LockKeyhole, "Your credentials, your call", "Choose what is public, what stays private, and which achievements deserve the spotlight."],
-  [Sparkles, "Helpful local AI", "Let your own computer suggest metadata. You stay in control, and manual entry always works."],
   [Upload, "Files made presentable", "Keep original PDFs and images close, with previews ready for your collection."],
   [FileText, "Organised your way", "Group by skill domain or issuer, then put your best work first."],
 ];
