@@ -420,3 +420,59 @@ button.pinned-credential-card{width:100%;cursor:pointer}
 .stats-grid article>span{grid-column:1;grid-row:1;align-self:center;margin:0!important;min-width:0}
 .stats-grid article>b{grid-column:1/-1;grid-row:2;margin:8px 0 0;line-height:1}
 .stats-grid article>small{grid-column:1/-1;grid-row:3;margin-top:5px}
+
+/* Theme-aware, high-contrast interaction states */
+.dash-shell:not(.dark) .button-outline:hover{border-color:#9672e8;background:#f0ebff;color:#5732ba}
+.dash-shell.dark .button-outline:hover{border-color:#9474dc;background:#292340;color:#e9e0ff;box-shadow:0 0 0 3px #9a74e31f}
+.dash-shell:not(.dark) .side-link:hover:not(.active){background:#f0ebff;color:#5937bf}
+.dash-shell.dark .side-link:hover:not(.active){background:#292340;color:#e8deff}
+.dash-shell.dark .side-link.active,.dash-shell.dark .side-link.active:hover{background:linear-gradient(110deg,#30234f,#173a3a);color:#eee7ff;box-shadow:inset 0 -2px #a47aff}
+.dash-shell:not(.dark) .quick-actions>button:hover{background:#f0ebff;color:#5438a4;box-shadow:inset 0 0 0 1px #d5c8fb}
+.dash-shell.dark .quick-actions>button:hover{background:#292340;color:#eee7ff;box-shadow:inset 0 0 0 1px #514274}
+.dash-shell.dark .quick-actions>button:hover small{color:#c5bddc}
+.dash-shell:not(.dark) .credential-row:hover{background:#f5f1ff}
+.dash-shell.dark .credential-row:hover{background:#242039}
+.dash-shell:not(.dark) .credential-visual-card:hover{border-color:#a68be9;box-shadow:0 12px 26px #7049c51b}
+.dash-shell.dark .credential-visual-card:hover{border-color:#765ab3;box-shadow:0 12px 28px #0006,0 0 0 1px #765ab344}
+.dash-shell:not(.dark) .visual-actions button:hover{border-color:#b8a3ef;background:#f0ebff;color:#5735bd}
+.dash-shell.dark .visual-actions button:hover{border-color:#765ab3;background:#302747;color:#e9deff}
+.dash-shell:not(.dark) .badge-tile:hover{border-color:#9a73e8;background:#f5f1ff;box-shadow:0 8px 20px #6842b51c}
+.dash-shell.dark .badge-tile:hover{border-color:#8c6cc9;background:#201c35;box-shadow:0 8px 22px #0006,0 0 0 1px #8c6cc944}
+.dash-shell:not(.dark) .icon-button:hover{border-color:#c8b7f3;background:#f1edff;color:#5836bc}
+.dash-shell.dark .icon-button:hover{border-color:#725aab;background:#2b2541;color:#eee6ff}
+.dash-shell:not(.dark) .picker-option>button:first-child:hover{background:#f0ebff;color:#5435b3}
+.dash-shell.dark .picker-option>button:first-child:hover{background:#292340;color:#eee7ff}
+.dash-shell:not(.dark) .picker-remove:hover{background:#fff0f1;color:#b42332}
+.dash-shell.dark .picker-remove:hover{background:#3b252d;color:#ffb8bd}
+.dash-shell:not(.dark) .picker-create-match:hover,.dash-shell:not(.dark) .picker-footer button:hover{background:#eee8ff;color:#5735bd}
+.dash-shell.dark .picker-create-match:hover,.dash-shell.dark .picker-footer button:hover{border-radius:6px;background:#302747;color:#f0e8ff}
+.dash-shell.dark .picker-footer button:last-child:hover{color:#f0e8ff}
+.dash-shell:not(.dark) .provider-choice:hover{border-color:#a48be6;background:#f6f2ff}
+.dash-shell.dark .provider-choice:hover{border-color:#725aab;background:#292340;color:#eee7ff}
+.dash-shell.dark .provider-choice.selected:hover{border-color:#a17bea;background:linear-gradient(110deg,#342653,#184342)}
+.dash-shell:not(.dark) .text-action:hover{color:#5634b5}
+.dash-shell.dark .text-action:hover,.dash-shell.dark .group-order-controls button:hover{color:#d6c5ff}
+.dash-shell.dark .profile-url button:hover{color:#d6c5ff}
+.dash-shell.dark .delete-button:hover,.dash-shell.dark .visual-actions button.visual-delete:hover{border-color:#a7565d;background:#3b252d;color:#ffc0c3}
+.dash-shell:not(.dark) .profile-url button:hover{color:#5634b5}
+.dash-shell:not(.dark) .group-order-controls button:hover{color:#5634b5}
+.dash-shell:not(.dark) .picker-create-form button:hover{border-color:#b8a3ef;background:#eee8ff;color:#5735bd}
+.dash-shell.dark .picker-create-form button{border-color:#554776;background:#292340;color:#eee7ff}
+.dash-shell.dark .picker-create-form button:hover{border-color:#8a6bc8;background:#302747;color:#fff}
+.dash-shell.dark .picker-create-form button:last-child{background:transparent;color:#c9bfdc}
+.dash-shell.dark .picker-create-form button:last-child:hover{background:#302747;color:#fff}
+.dash-shell:not(.dark) .delete-button:hover,.dash-shell:not(.dark) .visual-actions button.visual-delete:hover{border-color:#efc1c6;background:#fff0f1;color:#a51f32}
+.public-page:not(.dark) .theme-switch:hover{border-color:#8c62ea;background:#f0ebff;color:#5634b5;box-shadow:0 0 0 3px #8c62ea20;transform:translateY(-1px)}
+.public-page.dark .theme-switch:hover{border-color:#8c6bc5;background:#292340;color:#eee7ff;box-shadow:0 0 0 3px #8c62ea28;transform:translateY(-1px)}
+.public-page:not(.dark) .public-share-url button:hover{background:#e9e2ff;color:#5634b5}
+.public-page.dark .public-share-url button:hover{background:#302747;color:#eee7ff}
+.public-page:not(.dark) .badge-details-actions .button-outline:hover{border-color:#9672e8;background:#f0ebff;color:#5732ba}
+.public-page.dark .badge-details-actions .button-outline:hover{border-color:#9474dc;background:#292340;color:#e9e0ff;box-shadow:0 0 0 3px #9a74e31f}
+.public-page:not(.dark) .icon-button:hover{border-color:#c8b7f3;background:#f1edff;color:#5836bc}
+.public-page.dark .icon-button:hover{border-color:#725aab;background:#2b2541;color:#eee6ff}
+.public-page:not(.dark) .public-certificate-card:hover{border-color:#a88ae5;box-shadow:0 14px 28px #7049c522}
+.public-page.dark .public-certificate-card:hover{border-color:#785fba;box-shadow:0 14px 28px #0007,0 0 0 1px #785fba44}
+.public-page:not(.dark) .view-all-badges:hover{border-color:#8a65d1;background:#eee8ff;color:#5634b5}
+.public-page.dark .view-all-badges:hover{border-color:#9b7bdd;background:#292340;color:#eee7ff;box-shadow:0 0 0 3px #8c62ea20}
+.public-page:not(.dark) .public-footer a:hover{color:#5735bd}
+.public-page.dark .public-footer a:hover{color:#d6c5ff}
