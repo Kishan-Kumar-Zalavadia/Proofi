@@ -235,3 +235,5 @@
 .dash-shell.dark .provider-logo{background:#303c34;color:#b8d4bf}
 .dash-shell.dark .provider-logo.p1{background:#403c30;color:#e6c985}
 .dash-shell.dark .provider-logo.p2{background:#393647;color:#c8bce5}
+.featured-certificates .public-certificate-grid{padding:12px;border:1px solid #e7e0cd;border-radius:10px;background:linear-gradient(130deg,#fbf7ea,#f6f1e2)}
+.public-page.dark .featured-certificates .public-certificate-grid{border-color:#594f36;background:linear-gradient(130deg,#393329,#2a2b23)}
