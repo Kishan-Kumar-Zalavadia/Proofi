@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronDown, Plus, Search, Trash2 } from "lucide-react";
+import { identityColor } from "@/lib/identity-color";
 
 export type PickerOption = { id?: string; name: string; kind: "default" | "custom" };
 
@@ -59,14 +60,14 @@ export function SearchablePicker({
     <span className="picker-label">{label}{required && <i aria-hidden="true"> *</i>}</span>
     <div className="searchable-picker" ref={root}>
       <button type="button" className="picker-trigger" role="combobox" aria-label={label} aria-required={required} aria-expanded={open} aria-haspopup="listbox" onClick={() => setOpen((current) => !current)}>
-        <span className={value ? "" : "picker-placeholder"}>{value || placeholder}</span><ChevronDown size={16}/>
+        <span className={value ? "picker-value" : "picker-placeholder"}>{value && <i className="identity-dot" style={{ backgroundColor: identityColor(value) }}/ >}{value || placeholder}</span><ChevronDown size={16}/>
       </button>
       {open && <div className="picker-popover">
         <label className="picker-search"><Search size={15}/><input autoFocus value={search} onChange={(event) => setSearch(event.target.value)} placeholder={`Search ${label.toLowerCase()}…`}/></label>
         <div className="picker-options" role="listbox" aria-label={label}>
           {filtered.length === 0 && <p className="picker-no-results">No matching {label.toLowerCase()}.</p>}
           {filtered.map((option) => <div className="picker-option" key={`${option.kind}-${option.id || option.name}`}>
-            <button type="button" role="option" aria-selected={value === option.name} onClick={() => { onChange(option.name); setOpen(false); setSearch(""); }}><span>{option.name}<small>{option.kind === "custom" ? "Custom" : "Popular"}</small></span>{value === option.name && <Check size={15}/>}</button>
+            <button type="button" role="option" aria-selected={value === option.name} onClick={() => { onChange(option.name); setOpen(false); setSearch(""); }}><span className="picker-option-name"><i className="identity-dot" style={{ backgroundColor: identityColor(option.name) }}/><span>{option.name}<small>{option.kind === "custom" ? "Custom" : "Popular"}</small></span></span>{value === option.name && <Check size={15}/>}</button>
             <button type="button" className="picker-remove" aria-label={`Remove ${option.name}`} title={option.kind === "custom" ? `Delete custom ${label.toLowerCase()}` : `Hide default ${label.toLowerCase()}`} onClick={() => onRemove(option)}><Trash2 size={14}/></button>
           </div>)}
         </div>
