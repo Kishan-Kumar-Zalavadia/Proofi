@@ -237,3 +237,30 @@
 .dash-shell.dark .provider-logo.p2{background:#393647;color:#c8bce5}
 .featured-certificates .public-certificate-grid{padding:12px;border:1px solid #e7e0cd;border-radius:10px;background:linear-gradient(130deg,#fbf7ea,#f6f1e2)}
 .public-page.dark .featured-certificates .public-certificate-grid{border-color:#594f36;background:linear-gradient(130deg,#393329,#2a2b23)}
+.public-page .pinned-section{margin-top:28px}
+.pinned-section>.public-section-title{margin-bottom:10px}
+.pinned-subsection{margin-top:14px}
+.pinned-subsection>h3{margin:0 0 8px;color:var(--pub-muted);font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.pinned-credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pinned-credential-card{display:flex;align-items:center;gap:11px;min-width:0;min-height:88px;overflow:hidden;padding:9px;border:1px solid #ad7d31;border-radius:9px;background:var(--pub-card);color:var(--pub-text);text-align:left;text-decoration:none}
+button.pinned-credential-card{width:100%;cursor:pointer}
+.pinned-credential-art{flex:0 0 68px;width:68px;height:68px;overflow:hidden;border-radius:6px;background:var(--pub-soft)}
+.pinned-credential-art .credential-artwork{width:100%;height:100%;background:transparent}
+.pinned-credential-info{display:flex;flex-direction:column;gap:5px;min-width:0}
+.pinned-credential-info small{color:#bc8b35;font-size:8px;font-weight:800;letter-spacing:.8px}
+.pinned-credential-info b{display:-webkit-box;overflow:hidden;font-size:11px;line-height:1.35;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.pinned-credential-info>span{overflow:hidden;color:var(--pub-muted);font-size:9px;text-overflow:ellipsis;white-space:nowrap}
+.badges-section .badge-grid.badge-tile-grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.badges-section .badge-tile{padding:6px;border-color:#6550ad;background:#101426}
+.public-page:not(.dark) .badges-section .badge-tile{background:#fff}
+.public-page.dark .badges-section .badge-tile{background:#080a09}
+.view-all-badges{display:block;min-width:160px;margin:15px auto 0;padding:10px 16px;border:1px solid #6348a1;border-radius:9px;background:transparent;color:#9d83ff;font-size:11px;font-weight:700;cursor:pointer}
+.view-all-badges:hover{background:#7250c31a}
+.public-page .public-certificate-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:1100px){.badges-section .badge-grid.badge-tile-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:850px){.pinned-credential-grid,.public-page .public-certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.badges-section .badge-grid.badge-tile-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){.badges-section .badge-grid.badge-tile-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pinned-credential-card{min-height:76px;padding:7px;gap:8px}.pinned-credential-art{flex-basis:56px;width:56px;height:56px}}
+@media(max-width:430px){.pinned-credential-grid{grid-template-columns:1fr}.badges-section .badge-grid.badge-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.featured-card{border-color:#bd832a;box-shadow:0 4px 12px #8d631522}
+.pinned-certificate-group .public-group-head{margin-top:2px}
+.pinned-heading-mark{color:#bd832a;font-size:11px}
