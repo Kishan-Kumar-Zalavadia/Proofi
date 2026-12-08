@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820" role="img" aria-labelledby="title desc">
+  <title id="title">Proofi Hub product preview</title>
+  <desc id="desc">Illustrative product interface showing the credential dashboard, an organized certificate collection, and a public profile.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11132a"/><stop offset="1" stop-color="#090b17"/></linearGradient>
+    <linearGradient id="violet" x2="1" y2="1"><stop stop-color="#9b68ff"/><stop offset="1" stop-color="#6537e8"/></linearGradient>
+    <linearGradient id="teal" x2="1" y2="1"><stop stop-color="#21d8c0"/><stop offset="1" stop-color="#078d9e"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9e9f8"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="17" flood-color="#050610" flood-opacity=".35"/></filter>
+    <clipPath id="dashclip"><rect x="55" y="115" width="895" height="650" rx="24"/></clipPath>
+  </defs>
+  <rect width="1500" height="820" rx="32" fill="#efedf8"/>
+  <rect x="24" y="24" width="1452" height="772" rx="26" fill="url(#bg)"/>
+  <circle cx="1330" cy="100" r="250" fill="#784af4" opacity=".08"/>
+  <circle cx="140" cy="760" r="260" fill="#0eb6ad" opacity=".07"/>
+  <text x="58" y="72" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700">proofi<tspan fill="#b7b5c9" font-weight="400">hub</tspan></text>
+  <rect x="169" y="48" width="54" height="25" rx="7" fill="#2e2250" stroke="#6546ab"/><text x="182" y="65" fill="#d4c5ff" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">BETA</text>
+  <text x="58" y="100" fill="#9d9bb6" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">YOUR ACHIEVEMENTS, IN ONE PLACE</text>
+  <g filter="url(#shadow)">
+    <rect x="55" y="115" width="895" height="650" rx="24" fill="#0d1020" stroke="#34364e"/>
+    <g clip-path="url(#dashclip)">
+      <rect x="55" y="115" width="895" height="57" fill="#111429"/><path d="M55 172H950" stroke="#30334b"/>
+      <text x="80" y="150" fill="#a5a4bb" font-family="Arial,sans-serif" font-size="13">Overview　 Certificates　 Badges　 Import　 Profile &amp; settings</text>
+      <rect x="770" y="131" width="145" height="28" rx="8" fill="#1d1931" stroke="#5c458c"/><text x="791" y="149" fill="#ded3ff" font-family="Arial,sans-serif" font-size="11">☼　Light mode</text>
+      <text x="83" y="213" fill="#a8a0cf" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">YOUR COLLECTION</text>
+      <text x="82" y="251" fill="#f7f5ff" font-family="Arial,sans-serif" font-size="27" font-weight="700">A record of what you’ve learned.</text>
+      <text x="83" y="275" fill="#9a9bb2" font-family="Arial,sans-serif" font-size="13">Organized by skill. Shared on your terms.</text>
+      <g font-family="Arial,sans-serif">
+        <rect x="82" y="296" width="190" height="75" rx="13" fill="#1c1731" stroke="#794fe0"/><text x="99" y="326" fill="#fff" font-size="25" font-weight="700">24</text><text x="99" y="350" fill="#bba4ff" font-size="10" letter-spacing="1.2">CERTIFICATES</text>
+        <rect x="284" y="296" width="190" height="75" rx="13" fill="#102a28" stroke="#148c7d"/><text x="301" y="326" fill="#fff" font-size="25" font-weight="700">18</text><text x="301" y="350" fill="#62ddc5" font-size="10" letter-spacing="1.2">BADGES</text>
+        <rect x="486" y="296" width="190" height="75" rx="13" fill="#302315" stroke="#ae792d"/><text x="503" y="326" fill="#fff" font-size="25" font-weight="700">3</text><text x="503" y="350" fill="#f6c35b" font-size="10" letter-spacing="1.2">FEATURED</text>
+        <rect x="688" y="296" width="232" height="75" rx="13" fill="#142332" stroke="#347fa4"/><text x="705" y="326" fill="#fff" font-size="25" font-weight="700">6</text><text x="705" y="350" fill="#6fc9ed" font-size="10" letter-spacing="1.2">SKILL DOMAINS</text>
+      </g>
+      <text x="83" y="416" fill="#f1effa" font-family="Arial,sans-serif" font-size="17" font-weight="700">Certificates</text><text x="83" y="437" fill="#8e8ea5" font-family="Arial,sans-serif" font-size="11">A visual library of earned credentials</text>
+      <g>
+        <rect x="82" y="454" width="196" height="240" rx="13" fill="#111429" stroke="#41445b"/><rect x="82" y="454" width="196" height="5" rx="3" fill="#e4a52f"/><rect x="96" y="472" width="168" height="121" rx="5" fill="url(#paper)"/><rect x="109" y="483" width="142" height="98" rx="2" fill="#fff" stroke="#cfd1da"/><circle cx="133" cy="506" r="10" fill="#7350eb"/><text x="152" y="511" fill="#25233a" font-family="Arial,sans-serif" font-size="13" font-weight="700">Google</text><path d="M119 531h120M119 542h104M119 553h113M119 564h82" stroke="#d7d8df" stroke-width="4"/><text x="98" y="625" fill="#f2f0fc" font-family="Arial,sans-serif" font-size="12" font-weight="700">Data Analytics</text><circle cx="104" cy="650" r="4" fill="#8e48db"/><text x="115" y="654" fill="#a5a4bb" font-family="Arial,sans-serif" font-size="10">Google · Data</text><rect x="96" y="668" width="78" height="16" rx="8" fill="#252038"/><text x="105" y="679" fill="#c2aeff" font-family="Arial,sans-serif" font-size="8">FEATURED</text>
+        <rect x="294" y="454" width="196" height="240" rx="13" fill="#111429" stroke="#41445b"/><rect x="294" y="454" width="196" height="5" rx="3" fill="#dc4b8f"/><rect x="308" y="472" width="168" height="121" rx="5" fill="#102119"/><rect x="320" y="484" width="144" height="96" rx="2" fill="#153322"/><text x="335" y="511" fill="#bde8c6" font-family="Arial,sans-serif" font-size="11" font-weight="700">CERTIFICATE</text><path d="M332 524h116M332 535h90M332 546h108" stroke="#4f8a61" stroke-width="4"/><circle cx="392" cy="563" r="11" fill="#f3c450"/><text x="310" y="625" fill="#f2f0fc" font-family="Arial,sans-serif" font-size="12" font-weight="700">Cloud Foundations</text><circle cx="316" cy="650" r="4" fill="#d9438d"/><text x="327" y="654" fill="#a5a4bb" font-family="Arial,sans-serif" font-size="10">AWS · Cloud</text>
+        <rect x="506" y="454" width="196" height="240" rx="13" fill="#111429" stroke="#41445b"/><rect x="506" y="454" width="196" height="5" rx="3" fill="#10b9a6"/><rect x="520" y="472" width="168" height="121" rx="5" fill="#ecf5f3"/><circle cx="604" cy="514" r="27" fill="#f7fcfa" stroke="#198e7c" stroke-width="5"/><path d="M586 543h36M585 554h38M592 565h24" stroke="#87b9ab" stroke-width="4"/><text x="522" y="625" fill="#f2f0fc" font-family="Arial,sans-serif" font-size="12" font-weight="700">UX Design</text><circle cx="528" cy="650" r="4" fill="#10b9a6"/><text x="539" y="654" fill="#a5a4bb" font-family="Arial,sans-serif" font-size="10">Coursera · Design</text>
+        <rect x="718" y="454" width="202" height="240" rx="13" fill="#111429" stroke="#41445b"/><rect x="718" y="454" width="202" height="5" rx="3" fill="#4b9ce3"/><rect x="732" y="472" width="174" height="121" rx="5" fill="#11152e"/><path d="M819 487l36 21v43l-36 22-36-22v-43z" fill="#202a57" stroke="#53a4ef" stroke-width="3"/><path d="M819 500l23 14v28l-23 14-23-14v-28z" fill="#6444cc"/><text x="750" y="625" fill="#f2f0fc" font-family="Arial,sans-serif" font-size="12" font-weight="700">Security Essentials</text><circle cx="740" cy="650" r="4" fill="#4b9ce3"/><text x="751" y="654" fill="#a5a4bb" font-family="Arial,sans-serif" font-size="10">Cisco · Security</text>
+      </g>
+      <text x="83" y="735" fill="#74758d" font-family="Arial,sans-serif" font-size="10">Visibility is yours to choose for every credential.</text>
+    </g>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="985" y="115" width="460" height="650" rx="24" fill="#fff" stroke="#ded9ed"/>
+    <rect x="985" y="115" width="460" height="54" rx="24" fill="#fbfaff"/><path d="M985 169h460" stroke="#eeeaf5"/>
+    <text x="1015" y="149" fill="#24223a" font-family="Arial,sans-serif" font-size="17" font-weight="700">proofi<tspan fill="#827f95" font-weight="400">hub</tspan></text>
+    <rect x="1323" y="129" width="96" height="27" rx="9" fill="url(#violet)"/><text x="1341" y="147" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700">Share profile</text>
+    <circle cx="1400" cy="203" r="105" fill="#16bfa8" opacity=".08"/>
+    <rect x="1015" y="204" width="56" height="56" rx="16" fill="url(#violet)"/><text x="1032" y="239" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">AM</text>
+    <text x="1085" y="225" fill="#211f35" font-family="Arial,sans-serif" font-size="19" font-weight="700">Alex Morgan</text><text x="1085" y="247" fill="#77778b" font-family="Arial,sans-serif" font-size="11">Product designer · lifelong learner</text>
+    <rect x="1015" y="280" width="124" height="28" rx="14" fill="#f1ecff"/><text x="1028" y="298" fill="#7047d9" font-family="Arial,sans-serif" font-size="10" font-weight="700">24 certificates</text>
+    <rect x="1148" y="280" width="99" height="28" rx="14" fill="#e8fbf6"/><text x="1160" y="298" fill="#078b78" font-family="Arial,sans-serif" font-size="10" font-weight="700">18 badges</text>
+    <text x="1015" y="353" fill="#232138" font-family="Arial,sans-serif" font-size="15" font-weight="700">Pinned achievements</text><text x="1015" y="372" fill="#8b899c" font-family="Arial,sans-serif" font-size="10">A few proud moments, brought forward</text>
+    <rect x="1015" y="390" width="400" height="92" rx="12" fill="#fffaf0" stroke="#e9b13d"/><rect x="1028" y="401" width="110" height="68" rx="5" fill="url(#paper)"/><path d="M1040 412h84M1040 423h72M1040 434h80M1040 445h61" stroke="#c4c8d5" stroke-width="4"/><text x="1152" y="425" fill="#25233a" font-family="Arial,sans-serif" font-size="11" font-weight="700">Software Engineer</text><text x="1152" y="445" fill="#77778b" font-family="Arial,sans-serif" font-size="9">AWS · Cloud Computing</text><text x="1152" y="463" fill="#b87913" font-family="Arial,sans-serif" font-size="8" font-weight="700">★ FEATURED CERTIFICATE</text>
+    <text x="1015" y="520" fill="#232138" font-family="Arial,sans-serif" font-size="15" font-weight="700">The collection</text><text x="1015" y="539" fill="#8b899c" font-family="Arial,sans-serif" font-size="10">Filter by domain or issuer</text>
+    <g>
+      <rect x="1015" y="558" width="122" height="135" rx="12" fill="#f8f7fd" stroke="#d9d5e8"/><circle cx="1076" cy="608" r="31" fill="#e6e0ff"/><path d="M1076 583l19 11v25l-19 12-19-12v-25z" fill="#7c52ee"/><text x="1032" y="663" fill="#2b2940" font-family="Arial,sans-serif" font-size="9" font-weight="700">Google AI badge</text><text x="1032" y="678" fill="#828095" font-family="Arial,sans-serif" font-size="8">Google</text>
+      <rect x="1147" y="558" width="122" height="135" rx="12" fill="#f8f7fd" stroke="#d9d5e8"/><rect x="1161" y="576" width="94" height="65" rx="4" fill="#fff" stroke="#d8d7e1"/><circle cx="1208" cy="598" r="13" fill="#d7f5eb" stroke="#128b75" stroke-width="4"/><path d="M1174 620h68" stroke="#c3c5d2" stroke-width="4"/><text x="1164" y="663" fill="#2b2940" font-family="Arial,sans-serif" font-size="9" font-weight="700">UX Certificate</text><text x="1164" y="678" fill="#828095" font-family="Arial,sans-serif" font-size="8">Coursera</text>
+      <rect x="1279" y="558" width="136" height="135" rx="12" fill="#f8f7fd" stroke="#d9d5e8"/><circle cx="1347" cy="608" r="31" fill="#d8f7f0"/><path d="M1347 582l20 12v26l-20 12-20-12v-26z" fill="#10a995"/><text x="1295" y="663" fill="#2b2940" font-family="Arial,sans-serif" font-size="9" font-weight="700">Cloud Practitioner</text><text x="1295" y="678" fill="#828095" font-family="Arial,sans-serif" font-size="8">AWS</text>
+    </g>
+    <text x="1015" y="732" fill="#89869b" font-family="Arial,sans-serif" font-size="9">A shareable portfolio that stays under your control.</text>
+  </g>
+</svg>
